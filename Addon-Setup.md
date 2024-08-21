@@ -13,4 +13,5 @@ And finally, you need to declare the value for `deps.trickster` referenced in th
 ```properties
 deps.trickster=2.0.0-alpha.23
 ```
+The version in the snippet above is an example, and you may need to replace it with the version you intend to target. 
 Now if you rebuild Gradle, all the necessary dependencies should be loaded, and you can move on to [making your first trick](Making-Tricks.md)!
