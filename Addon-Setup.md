@@ -71,4 +71,4 @@ deps.modmenu=11.0.1
 deps.sodium=mc1.21-0.5.11
 deps.transmog=fabric-1.4.1+1.21
 ```
-Now if you rebuild Gradle, all the necessary dependencies should be loaded, and you can move on to [making your first trick](Making-Tricks.md)!
+Now if you rebuild Gradle, all the necessary dependencies should be loaded, and you can move on to [making your first trick](https://github.com/enjarai/trickster/wiki/Making-Tricks.md)!
