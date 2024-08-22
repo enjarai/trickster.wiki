@@ -59,13 +59,15 @@ You may name it anything, as long as it contains only underscores and lower-case
 }
 ```
 ````
-Make sure the title, icon, and book category are correct! Then, beneath this code block, you can put a short description of this entry. 
+Make sure the title, icon, and book category are correct! 
+For more info on the available properties an entry can have, please refer to the [docs](https://docs.wispforest.io/lavender/metadata-format/). 
+Then, beneath this code block, you can put a short description of this entry. 
 ```markdown
 Cool tricks to impress your friends!
 
 ;;;;;
 ```
-The five semicolons at the end denote a page break. For more info on Lavender syntax, please refer to its [docs](https://docs.wispforest.io/lavender/markdown-syntax/). 
+The five semicolons at the end denote a page break. For more info on Lavender syntax, please refer to its [documentation](https://docs.wispforest.io/lavender/markdown-syntax/). 
 Following this page break, we can add our first entry:
 ```markdown
 <|glyph@trickster:templates|trick-id=mymod:is_even,title=Even Distortion|>
