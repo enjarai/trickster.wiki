@@ -35,10 +35,43 @@ Your new trick should now be available in-game, but there's something missing st
 
 # Translations and documentation
 
-If you tried to use `IsEvenTrick` in-game without passing it a number, you may have noticed that the blunder in chat doesn't display the trick's name, but rather its translation key. 
+If you tried to use `IsEvenTrick` in-game without passing it a number, 
+you may have noticed that the blunder in chat doesn't display the trick's name, but rather its translation key. 
 You can add the translation for that key in your language file as you would any other translation. 
 
 Now, the final step: adding an entry to the Tome of Tomfoolery. 
 While this isn't necessary, it is highly recommended, as otherwise there will be no way for players to know how to draw your trick without looking at the code themselves. 
+
+Create the directory `assets/trickster/lavender/entries/tome_of_tomfoolery` in your mod resources if it doesn't exist already. Within this directory, create a markdown file. 
+You may name it anything, as long as it contains only underscores and lower-case letters, but if it conflicts with a file from Trickster, 
+Trickster's version of that file will be replaced by your mod's version in-game. At the top of this file, include a JSON code block, like so:
+```json
+{
+  "title": "Addon Trick",
+  "icon": "minecraft:stone",
+  "category": "trickster:tricks"
+}
+```
+Make sure the title, icon, and book category are correct! Then, beneath this code block, you can put a short description of this entry. 
+```markdown
+Cool tricks to impress your friends!
+
+;;;;;
+```
+The five semicolons at the end denotes a page break. For more info on Lavender syntax, please refer to its [docs](https://docs.wispforest.io/lavender/markdown-syntax/). 
+Following this page break, we can add our first entry:
+```markdown
+<|glyph@trickster:templates|trick-id=mymod:is_even,title=Even Distortion|>
+
+number -> boolean
+
+---
+
+Returns whether the given number is even.
+```
+Be sure to replace `mymod:is_even` with the correct identifier, and to change the string after `title=` so it matches the translation. 
+And finally, you have your first trick available in game, with an entry in the Tome of Tomfoolery, so it can be found!
+
+# Ploys
 
 //TODO
