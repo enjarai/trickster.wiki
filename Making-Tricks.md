@@ -83,4 +83,4 @@ And finally, you have your first trick available in game, with an entry in the T
 
 # Ploys
 
-//TODO
+//TODO: `tryWard`, `useMana`, `expectCanBuild`, and mana usage Lavender element
