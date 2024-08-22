@@ -45,6 +45,7 @@ While this isn't necessary, it is highly recommended, as otherwise there will be
 Create the directory `assets/trickster/lavender/entries/tome_of_tomfoolery` in your mod resources if it doesn't exist already. Within this directory, create a markdown file. 
 You may name it anything, as long as it contains only underscores and lower-case letters, but if it conflicts with a file from Trickster, 
 Trickster's version of that file will be replaced by your mod's version in-game. At the top of this file, include a JSON code block, like so:
+````markdown
 ```json
 {
   "title": "Addon Trick",
@@ -52,6 +53,7 @@ Trickster's version of that file will be replaced by your mod's version in-game.
   "category": "trickster:tricks"
 }
 ```
+````
 Make sure the title, icon, and book category are correct! Then, beneath this code block, you can put a short description of this entry. 
 ```markdown
 Cool tricks to impress your friends!
