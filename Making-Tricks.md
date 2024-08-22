@@ -58,7 +58,7 @@ Cool tricks to impress your friends!
 
 ;;;;;
 ```
-The five semicolons at the end denotes a page break. For more info on Lavender syntax, please refer to its [docs](https://docs.wispforest.io/lavender/markdown-syntax/). 
+The five semicolons at the end denote a page break. For more info on Lavender syntax, please refer to its [docs](https://docs.wispforest.io/lavender/markdown-syntax/). 
 Following this page break, we can add our first entry:
 ```markdown
 <|glyph@trickster:templates|trick-id=mymod:is_even,title=Even Distortion|>
