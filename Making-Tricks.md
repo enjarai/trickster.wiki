@@ -42,9 +42,14 @@ You can add the translation for that key in your language file as you would any 
 Now, the final step: adding an entry to the Tome of Tomfoolery. 
 While this isn't necessary, it is highly recommended, as otherwise there will be no way for players to know how to draw your trick without looking at the code themselves. 
 
-Create the directory `assets/trickster/lavender/entries/tome_of_tomfoolery` in your mod resources if it doesn't exist already. Within this directory, create a markdown file. 
-You may name it anything, as long as it contains only underscores and lower-case letters, but if it conflicts with a file from Trickster, 
-Trickster's version of that file will be replaced by your mod's version in-game. At the top of this file, include a JSON code block, like so:
+In your mod's assets (`resources/assets/mymod`), create the file `lavender/books/tome_of_tomfoolery.json`. In it, add the following snippet:
+```json
+{
+  "extend": "trickster:tome_of_tomfoolery"
+}
+```
+Then, create the directory `lavender/entries/tome_of_tomfoolery`. Within this directory, create a markdown file. 
+You may name it anything, as long as it contains only underscores and lower-case letters. At the top of this file, include a JSON code block, like so:
 ````markdown
 ```json
 {
