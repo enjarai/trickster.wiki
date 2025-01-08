@@ -10,7 +10,7 @@ public class IsEvenTrick extends Trick {
 
     @Override
     public Fragment activate(SpellContext ctx, List<Fragment> fragments) throws BlunderException {
-        return new BooleanFragment(expectInput(fragments, FragmentType.NUMBER, 0).number() % 2 == 0);
+        return BooleanFragment.of(expectInput(fragments, FragmentType.NUMBER, 0).number() % 2 == 0);
     }
 }
 ```
